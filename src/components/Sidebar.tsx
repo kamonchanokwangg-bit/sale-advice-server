@@ -1,7 +1,6 @@
-import { BRAND_LOGO_URL } from '../data/products';
 import type { TranslationDict } from '../data/i18n';
 import type { TabId, UserProfile } from '../types';
-import { ResilientImage } from './ResilientImage';
+import { BrandLogo } from './BrandLogo';
 
 interface SidebarProps {
   activeTab: TabId;
@@ -22,12 +21,7 @@ export function Sidebar({ activeTab, onSelectTab, user, onOpenAuth, t }: Sidebar
     <aside className="hidden md:flex md:w-64 md:flex-col md:shrink-0 min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant">
       <div className="p-gutter-md border-b border-light-outline-variant bg-light-primary text-light-on-primary">
         <div className="flex items-center gap-gutter-sm">
-          <ResilientImage
-            src={BRAND_LOGO_URL}
-            alt="Siam Feed & Food Logo"
-            className="w-11 h-11 rounded-full object-cover border-2 border-brand-gold shrink-0 bg-white"
-            fallbackIcon="storefront"
-          />
+          <BrandLogo className="w-11 h-11 rounded-full border-2 border-brand-gold shrink-0 bg-white" />
           <div className="min-w-0">
             <h1 className="font-headline text-[16px] leading-[22px] font-semibold text-light-on-primary truncate">
               {t.companyShort}

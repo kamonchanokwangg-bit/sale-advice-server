@@ -1,7 +1,6 @@
-import { BRAND_LOGO_URL } from '../data/products';
 import type { TranslationDict } from '../data/i18n';
 import type { Language, TabId, UserProfile } from '../types';
-import { ResilientImage } from './ResilientImage';
+import { BrandLogo } from './BrandLogo';
 
 interface HeaderProps {
   activeTab: TabId;
@@ -36,12 +35,7 @@ export function Header({
   return (
     <header className="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md md:px-gutter-lg py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
       <div className="flex items-center gap-gutter-sm min-w-0">
-        <ResilientImage
-          src={BRAND_LOGO_URL}
-          alt="Siam Feed & Food Logo"
-          className="w-9 h-9 rounded-full object-cover border border-light-primary md:hidden shrink-0 bg-white"
-          fallbackIcon="storefront"
-        />
+        <BrandLogo className="w-9 h-9 rounded-full border border-light-primary md:hidden shrink-0 bg-white" />
         <div className="min-w-0">
           <h2 className="font-headline text-[20px] leading-[28px] font-semibold text-light-on-surface truncate">
             {titleMap[activeTab]}
