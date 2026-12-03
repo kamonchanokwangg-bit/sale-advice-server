@@ -1,0 +1,6 @@
+{
+  "name": "Siam Feed & Food — Ledger & Quotation",
+  "description": "Wholesale fresh and grilled chicken product catalog, 7-day income & expense ledger, and official quotation generator for Siam Feed & Food Co., Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
